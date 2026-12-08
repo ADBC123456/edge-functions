@@ -3,15 +3,8 @@ pages_build_output_dir = "dist"
 compatibility_date = "2025-05-01"
 compatibility_flags = ["nodejs_compat"]
 
-# 如果使用 GitHub 连接 Cloudflare Pages 控制台部署：
-#   直接在 Cloudflare Pages 项目「设置 -> 绑定 (Bindings)」中添加 D1 数据库，变量名填 DB 即可，无需改动本文件。
-#
-# 如果使用本地 Wrangler CLI 部署（npm run deploy）：
-#   1. 执行: npx wrangler d1 create borrow-cloud-db
-#   2. 取消下面 4 行注释，并填入返回的 database_id：
-#
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "borrow-cloud-db"
-# database_id = "<替换为真实 database_id>"
-# migrations_dir = "migrations"
+[[d1_databases]]
+binding = "DB"
+database_name = "borrow-cloud-db"
+database_id = "5faae874-3344-43e0-b684-199b8d9cbf40"
+migrations_dir = "migrations"
